@@ -54,8 +54,11 @@ Yöntemler arası farklar **RMSE** ve **maksimum hata** metrikleri ile değerlen
 
 ## Proje Yapısı
 ├── model.py # Windkessel modeli ve diferansiyel denklem
+
 ├── pump.py # Kalp ve VAD pompa modelleri
+
 ├── solver.py # Euler ve RK4 çözücüleri, hata metrikleri
+
 ├── main.py # Simülasyon akışı ve grafikler
 └── README.md
 
